@@ -2,7 +2,7 @@
   "inscricoes": [
     { "id": 1, "nome": "inscrição01", "idEquipe": 1, "nomeEquipe": "equipe01", "idEdicaoTorneio": 1, "nomeEdicao": "edicao01" },
     { "id": 2, "nome": "inscrição02", "idEquipe": 2, "nomeEquipe": "equipe02", "idEdicaoTorneio": 2, "nomeEdicao": "edicao02" },
-    { "id": 3, "nome": "inscrição03", "idEquipe": 3, "nomeEquipe": "equipe03", "idEdicaoTorneio": 3, "nomeEdicao": "edicao03" },
+    { "id": 3, "nome": "inscrição03", "idEquipe": 3, "nomeEquipe": "equipe03", "idEdicaoTorneio": 3, "nomeEdicao": "edicao03" }
   ],
 
   "partidas": [
