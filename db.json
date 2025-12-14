@@ -6,9 +6,7 @@
   ],
 
   "partidas": [
-    { "id": 1, "idAssociacaoMandante": 1, "idAssociacaoVisitante": 2, "idArbitroPrincipal": 1, "idArbitroBandeirinhaA": 2, "idArbitroBandeirinhaB": 3, "idQuartoArbitro": 1, "idResultado": 1, "idEdicaoTorneio": 1, "idRodada": 1 },
-    { "id": 2, "idAssociacaoMandante": 2, "idAssociacaoVisitante": 3, "idArbitroPrincipal": 2, "idArbitroBandeirinhaA": 3, "idArbitroBandeirinhaB": 1, "idQuartoArbitro": 2, "idResultado": 2, "idEdicaoTorneio": 2, "idRodada": 2 },
-    { "id": 3, "idAssociacaoMandante": 3, "idAssociacaoVisitante": 1, "idArbitroPrincipal": 3, "idArbitroBandeirinhaA": 1, "idArbitroBandeirinhaB": 2, "idQuartoArbitro": 3, "idResultado": 3, "idEdicaoTorneio": 3, "idRodada": 3 }
+    { "id": 1, "idAssociacaoMandante": 1, "nomeAssociacaoMandante": "equipe01", "idAssociacaoVisitante": 2, "nomeAssociacaoVisitante": "equipe02", "idArbitroPrincipal": 1, "nomeArbitroPrincipal": "arbitro01", "idArbitroBandeirinhaA": 2, "nomeArbitroBandeirinhaA": "arbitro02", "idArbitroBandeirinhaB": 3, "nomeArbitroBandeirinhaB": "arbitro03", "idQuartoArbitro": 1, "nomeQuartoArbitro": "arbitro04", "idResultado": 1, "idEdicaoTorneio": 1, "nomeEdicaoTorneio": "edicao01", "idRodada": 1, "numeroRodada": "1"}
   ],
 
   "rodadas": [
